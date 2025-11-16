@@ -1,12 +1,12 @@
 [project]
-name = "temp-interim"
+name = "healthcare-interim-leadership"
 description = ""
 authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.interim-leadership]
+path = "contracts/interim-leadership.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
